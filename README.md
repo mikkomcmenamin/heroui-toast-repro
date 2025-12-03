@@ -24,7 +24,6 @@ All peer dependencies match the versions specified in the HeroUI Native README.
 ## Setup
 
 ```bash
-rm -rf node_modules package-lock.json
 npm install
 npm run dev
 ```
