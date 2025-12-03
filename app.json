@@ -1,0 +1,15 @@
+{
+	"expo": {
+		"name": "heroui-toast-repro",
+		"slug": "heroui-toast-repro",
+		"version": "1.0.0",
+		"scheme": "heroui-toast-repro",
+		"platforms": ["ios", "android"],
+		"ios": {
+			"bundleIdentifier": "com.example.herouitoastrepro"
+		},
+		"android": {
+			"package": "com.example.herouitoastrepro"
+		}
+	}
+}
